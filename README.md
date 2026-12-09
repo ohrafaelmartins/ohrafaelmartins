@@ -60,6 +60,7 @@ SRE / DevOps com mais de 10 anos em tecnologia, atuando com confiabilidade de pl
 ### Contato
 
 <p align="center">
+  <a href="https://ohrafaelmartins.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B1220?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/ohrafaelmartins/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:martins.rafael025@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
