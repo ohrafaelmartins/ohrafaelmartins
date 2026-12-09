@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ohrafaelmartins/vitae/main/docs/github-header.svg" alt="Rafael Martins - SRE e DevOps" width="100%" />
+  <img src="https://raw.githubusercontent.com/ohrafaelmartins/ohrafaelmartins/main/assets/github-header.svg" alt="Rafael Martins - SRE e DevOps" width="100%" />
 </p>
 
 <p align="center">
